@@ -44,11 +44,11 @@ cherrypepsicola so cute
 
 <p>
 <span style="color: #A65D65;">
-always looking 2 make friends.
+always looking 2 make friends!!
 <br>
-dont copy or ill find you
+dont copy or ill find you.
 <br>
-i really love karkat a lot
+i really love karkat a lot!!
 </span>
 </p>
 
