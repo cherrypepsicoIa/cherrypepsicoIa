@@ -46,7 +46,7 @@ cherrypepsicola so cute
 <span style="color: #A65D65;">
 always looking 2 make friends.
 <br>
-visit my links 4 info about me!
+dont copy or ill find you
 <br>
 i really love karkat a lot
 </span>
