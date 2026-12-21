@@ -25,7 +25,7 @@
 <p>
 <sub>
 <span style="color: #A65D65;">
-cherrypepsicola so cute
+♡ cherrypepsicola so cute ♡
 </span>
 </sub>
 </p>
